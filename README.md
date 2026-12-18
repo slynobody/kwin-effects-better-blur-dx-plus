@@ -41,9 +41,9 @@ new features
 > kcmshell6 kcm_kwin_effects
 
 # install (debian, experimental, Plasma 6.8.4, QT 6.11.2; precompiled) 
-> wget https://github.com/slynobody/kwin-effects-better-blur-dx-plus/releases/download/2.6.1f/int_better_blur_liquid_1-6_8_4_amd64.deb
+> wget https://github.com/slynobody/kwin-effects-better-blur-dx-plus/releases/download/2.6.1f/int_better_blur_liquid_1-6_8_4b_amd64.deb
 > 
-> sudo apt install ./int_better_blur_liquid_1-6_8_4_amd64.deb
+> sudo apt install ./int_better_blur_liquid_1-6_8_4b_amd64.deb
 > 
 > wget https://raw.githubusercontent.com/slynobody/liquid-plasma_better_blur/refs/heads/main/defaults
 >
