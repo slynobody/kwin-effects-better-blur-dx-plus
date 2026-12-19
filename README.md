@@ -1,13 +1,13 @@
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black)](https://ko-fi.com/integr)
 
 # better blur dx+
-<img width="468" height="216" alt="ezgif-2791664fde5198af" src="https://github.com/user-attachments/assets/1b245ea7-5e8f-4c0f-9cd5-7d6458cf8d19" />
+<img width="368" height="186" alt="ezgif-2791664fde5198af" src="https://github.com/user-attachments/assets/1b245ea7-5e8f-4c0f-9cd5-7d6458cf8d19" />
 
-## "liquid" blur for kde plasma (linux, plasma-extension, interface-effect)
-
+## "liquid" blur for kde plasma 
+linux plasma-extension, interface-effect,
 forked from: https://github.com/xarblu/kwin-effects-better-blur-dx
 
-<img width="800" height="450" alt="ezgif-8369bac370314c2f" src="https://github.com/user-attachments/assets/029c58df-c542-42f6-b5e2-127a1f54c3ac" />
+<img width="600" height="350" alt="b8h814" src="https://github.com/user-attachments/assets/2d2039b8-4dd2-43c6-9cfc-5feedaecadee" />
 
 # experimental: (v2.6.1h)
 
