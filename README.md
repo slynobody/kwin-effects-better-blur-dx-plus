@@ -15,7 +15,7 @@ new features
 * border highlight
 * mouse highlight
 * wobbly-windows-compatibility (bundled [BetterWobblyWindows](https://github.com/GoldenBilly/BetterWobblyWindows))
-* yet-another-magic-lamp-compatibility (bundled adapted [yaml-reloaded](https://github.com/koryboc/kwin-effects-yet-another-magic-lamp-reloaded))
+* yet-another-magic-lamp+-compatibility (bundled [Yet-Another-MagicLamp-dx-plus](https://github.com/slynobody/kwin-effects-yet-another-magic-lamp-rld-dx-plus))
 * better rounded corners
 * performace-tweaks
 
